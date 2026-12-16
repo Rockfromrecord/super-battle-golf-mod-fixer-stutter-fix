@@ -1,0 +1,15 @@
+super-battle
+super-battle-windows
+super-battle-offline
+super-battle-tool
+super-battle-stutter-fix
+super-battle-crash-fix
+super-battle-troubleshooting
+super-battle-golf-mod-fixer-stutter
+super-battle-golf-mod-fixer-windows
+super-battle-identify-broken-mods
+super-battle-remove-one
+super-battle-restore-clean-state
+super-battle-issue-scan
+super-battle-log-summary
+super-battle-change-history

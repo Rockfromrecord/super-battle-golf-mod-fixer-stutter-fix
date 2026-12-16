@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rockfromrecord.github.io/super-battle-golf-mod-fixer-stutter-fix/sitemap.xml
